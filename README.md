@@ -16,6 +16,10 @@ WebTorrent tracker is a required component of [WebTorrent](https://github.com/we
 - supports tracker "scrape" extension
 - statistics under /stats.json URL
 
+## Documentation
+
+- [Websocket API Documentation](docs/WEBSOCKET_API.md)
+
 ## Related projects
 
 - [P2P Media Loader](https://github.com/Novage/p2p-media-loader) - an open-source engine for P2P streaming of live and on demand video directly in a web browser HTML page
